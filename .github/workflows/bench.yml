@@ -31,7 +31,7 @@ jobs:
       - name: Setup Develocity for npm
         uses: gradle/develocity-actions/setup-npm@v2
         with:
-          develocity-url: https://dv-helm-standalone-unstable-main.grdev.net
+          develocity-url: https://develocity.mycompany.com
           develocity-access-key: ${{ secrets.DEVELOCITY_ACCESS_KEY }}
           develocity-injection-enabled: true
       - name: Install Modules
