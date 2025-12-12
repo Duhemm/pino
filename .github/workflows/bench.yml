@@ -29,7 +29,7 @@ jobs:
         with:
           node-version: lts/*
       - name: Setup Develocity for npm
-        uses: gradle/develocity-actions/setup-npm@v2
+        uses: gradle/develocity-actions/setup-npm@v2.0
         with:
           develocity-url: https://develocity.mycompany.com
           develocity-access-key: ${{ secrets.DEVELOCITY_ACCESS_KEY }}
